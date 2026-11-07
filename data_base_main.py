@@ -1,15 +1,11 @@
 import json
 
-def json_read():
-    with open("data_base.json") as file:
+def json_read(path):
+    with open(path) as file:
         read=json.load(file)
         return read
         
-def json_write(data):
-    with open("data_base.json","w") as file:
-        json.dump(data,file)
+def json_write(path,data):
+    with open(path,"w") as file:
+        json.dump(data,file,indent=4,ensure_ascii=False)
         
-# a=json_read()
-# a["user"]=
-# for i in a:
-#     print(a[i])

@@ -1,0 +1,20 @@
+{
+    "users": {
+        "Sanjar": {
+            "log": [
+                "get_balance",
+                "get_money:5000",
+                "get_balance",
+                "get_balance",
+                "deposit:300"
+            ]
+        },
+        "Miko": {
+            "log": [
+                "get_balance",
+                "get_money:5800",
+                "get_balance"
+            ]
+        }
+    }
+}

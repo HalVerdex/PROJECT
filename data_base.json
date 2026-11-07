@@ -1,1 +1,16 @@
-{"user": {"Sanjar": {"balance": 4600}}}
+{
+    "user": {
+        "Sanjar": {
+            "balance": 600
+        },
+        "Miko": {
+            "balance": 10000
+        },
+        "Cage": {
+            "balance": 0
+        },
+        "Sanajr": {
+            "balance": 2340
+        }
+    }
+}

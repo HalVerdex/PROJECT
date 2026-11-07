@@ -1,34 +1,25 @@
-import data_base_main as jsn
-def prover(i):
-    return i>0
+from main2 import Transition
+from logging import write_log
 def main():
-    name=input("Введите имя:")
+    name=input("введите имя баланса:")
+    obj_name=Transition(name)
     while True:
         try:
-            a=jsn.json_read()
-            if "user" not in a:
-                a["user"]={}
-            if name not in a["user"]:
-                a["user"][name]={"balance":0}
-                jsn.json_write(a)
-            choise=int(input("выберите операцию\n1-проверить счет\n2-добавить средства\n3-вывести деньги\n4-конец\n"))
+            choise=int(input("выберие операцию:\n1-проверить баланс\n2-депозит\n3-вывести деньги\n4-конец\n"))
             if choise==1:
-                print(a["user"][name]["balance"])
+                print(obj_name.get_balance())
+                write_log(name,f"get_balance")
             elif choise==2:
-                money=int(input("сколько хотите добавить:"))
-                a["user"][name]["balance"]+=money
-                jsn.json_write(a)
+                money=int(input("введите сумму депозита:"))
+                obj_name.deposit((money))
+                write_log(name,f"deposit:{money}")
             elif choise==3:
-                money=int(input("сколько хотите вывести:"))
-                a["user"][name]["balance"]-=money
-                jsn.json_write(a)
+                money=int(input("введите сумму снятие:"))
+                obj_name.get_money(money)
+                write_log(name,f"get_money:{money}")
             elif choise==4:
-                print("конец")
                 break
-            else:
-                print("неправильный выбор")
-        except ValueError:
-            print("Сумма неправильно введено")
-            
-            
+        except ValueError as e:
+            print(e)
+        
 main()
