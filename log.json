@@ -6,7 +6,10 @@
                 "get_money:5000",
                 "get_balance",
                 "get_balance",
-                "deposit:300"
+                "deposit:300",
+                "get_balance",
+                "deposit:9400",
+                "get_balance"
             ]
         },
         "Miko": {

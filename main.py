@@ -19,6 +19,8 @@ def main():
                 write_log(name,f"get_money:{money}")
             elif choise==4:
                 break
+            else:
+                print("только в дипазоне 1-4")
         except ValueError as e:
             print(e)
         
